@@ -1,0 +1,3 @@
+Hi Git!
+My name is Bao
+I am learning Git
